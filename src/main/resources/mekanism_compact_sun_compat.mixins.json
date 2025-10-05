@@ -1,0 +1,18 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.mekanismcompactsuncompat.mixin",
+  "compatibilityLevel": "JAVA_8",
+  "refmap": "mekanism_compact_sun_compat.refmap.json",
+  "mixins": [
+    "WorldUtilsMixin"
+  ],
+  "client": [
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}
